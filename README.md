@@ -1,6 +1,6 @@
 # GatherUp – Modern Community Discussion Platform
 
-A full-stack community platform inspired by Reddit, built with **Next.js**, **TypeScript**, **Tailwind CSS**, **Prisma**, **MySQL**, and **NextAuth**. Users can create communities, share posts, join real-time discussions, and participate in scheduled community sessions.
+A full-stack community platform built with **Next.js**, **TypeScript**, **Tailwind CSS**, **Prisma**, **MySQL**, and **NextAuth**. Users can create communities, share posts, join real-time discussions, and participate in scheduled community sessions.
 
 ---
 
