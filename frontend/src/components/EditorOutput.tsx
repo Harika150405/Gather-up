@@ -27,7 +27,18 @@ const style = {
 }
 
 const EditorOutput: FC<EditorOutputProps> = ({ content }) => {
-  const data = typeof content === 'string' ? JSON.parse(content) : content
+  if (!content) return null
+
+  let data: any
+  try {
+    data = typeof content === 'string' ? JSON.parse(content) : content
+  } catch (e) {
+    return null
+  }
+
+  if (!data || !data.blocks || !Array.isArray(data.blocks)) {
+    return null
+  }
 
   return (
     <Output
