@@ -1,35 +1,61 @@
+# GatherUp – Modern Community Discussion Platform
 
-# GatherUp - A Modern Fullstack Reddit Clone 
+A full-stack community platform inspired by Reddit, built with **Next.js**, **TypeScript**, **Tailwind CSS**, **Prisma**, **MySQL**, and **NextAuth**. Users can create communities, share posts, join real-time discussions, and participate in scheduled community sessions.
 
-Built with the Next.js App Router, TypeScript & Tailwind
+---
 
+## ✨ Features
 
-## Features
+- 🔐 Google Authentication (NextAuth)
+- 👥 Create & join communities
+- 📝 Create text, image, and link posts
+- 👍 Upvote & downvote posts and comments
+- 💬 Nested comments and replies
+- 📅 Scheduled discussion sessions
+- ⚡ Real-time chat with Socket.IO
+- 🤖 AI-powered content moderation
+- 🔍 Search communities and posts
+- 📷 Image uploads & link previews
+- 🚀 Infinite scrolling & optimistic updates
+- 📱 Fully responsive design
 
- - Infinite scrolling for dynamically loading posts
- - Authentication using NextAuth & Google
- - Custom feed for authenticated users
- - Advanced caching using [Upstash Redis](https://upstash.com/?utm_source=Josh2)
- - Optimistic updates for a great user experience
- - Modern data fetching using React-Query
- - A beautiful and highly functional post editor
- - Image uploads & link previews
- - Full comment functionality with nested replies
- - ... and much more
+---
 
+## 🛠️ Tech Stack
 
-## Getting started
+- Next.js
+- React
+- TypeScript
+- Tailwind CSS
+- Prisma ORM
+- MySQL
+- NextAuth
+- Socket.IO
+- React Query
 
-To get started with this project, run
+---
+
+## ⚙️ Installation
 
 ```bash
-  git clone -b starter-code https://github.com/joschan21/breadit.git
+git clone https://github.com/Harika150405/Gatherup.git
+
+cd Gatherup
+
+npm install
+
+npx prisma generate
+
+npx prisma migrate dev
+
+npm run dev
 ```
 
-and copy these .env.example variables into a separate .env file:
+Create a `.env` file with:
 
-```bash
+```env
 DATABASE_URL=
+
 NEXTAUTH_SECRET=
 
 GOOGLE_CLIENT_ID=
@@ -42,40 +68,4 @@ REDIS_URL=
 REDIS_SECRET=
 ```
 
-if you'd like, you can paste this snippet for quick component creation (optional):
-```typescript
-// vscode settings -> user snippets -> typescriptreact.json
-```
-
-```json
-"Typescript React Function Component": {
-    "prefix": "fc",
-    "body": [
-      "import { FC } from 'react'",
-      "",
-      "interface ${TM_FILENAME_BASE}Props {",
-      "  $1",
-      "}",
-      "",
-      "const $TM_FILENAME_BASE: FC<${TM_FILENAME_BASE}Props> = ({$2}) => {",
-      "  return <div>$TM_FILENAME_BASE</div>",
-      "}",
-      "",
-      "export default $TM_FILENAME_BASE"
-    ],
-    "description": "Typescript React Function Component"
-  },
-  ```
-
-and that's all you need to get started!
-
-
-## Acknowledgements
-
-- [Upstash Redis](https://upstash.com/?utm_source=Josh2) for making this possible
-- [Code with Antonio](https://www.youtube.com/@codewithantonio) for thumbnail design inspiration
-- Shadcn's [Taxonomy respository](https://github.com/shadcn/taxonomy) for showcasing the post editor
-
-## License
-
-[MIT](https://choosealicense.com/licenses/mit/)
+---
