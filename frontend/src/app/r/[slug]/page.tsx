@@ -1,7 +1,7 @@
 import MiniCreatePost from '@/components/MiniCreatePost'
 import PostFeed from '@/components/PostFeed'
 import { getAuthSession } from '@/lib/auth'
-import { notFound } from 'next/navigation'
+import { notFound, redirect } from 'next/navigation'
 
 interface PageProps {
   params: {
@@ -11,6 +11,10 @@ interface PageProps {
 
 const Page = async ({ params }: PageProps) => {
   const { slug } = params
+
+  if (slug === 'global') {
+    redirect('/')
+  }
 
   const session = await getAuthSession()
 

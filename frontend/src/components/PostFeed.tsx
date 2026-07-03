@@ -76,7 +76,7 @@ const PostFeed: FC<PostFeedProps> = ({
               <Post
                 post={post as any}
                 commentAmt={post._count?.comments ?? post.comments?.length ?? 0}
-                subredditName={post.subreddit?.name ?? '🌍 Global'}
+                subredditName={post.subreddit?.name ?? 'global'}
                 votesAmt={votesAmt}
                 currentVote={currentVote}
               />
@@ -89,7 +89,7 @@ const PostFeed: FC<PostFeedProps> = ({
             key={post.id}
             post={post as any}
             commentAmt={post._count?.comments ?? post.comments?.length ?? 0}
-            subredditName={post.subreddit?.name ?? '🌍 Global'}
+            subredditName={post.subreddit?.name ?? 'global'}
             votesAmt={votesAmt}
             currentVote={currentVote}
           />

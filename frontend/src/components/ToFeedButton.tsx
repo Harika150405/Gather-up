@@ -24,7 +24,10 @@ const getSubredditPath = (pathname: string) => {
   const splitPath = pathname.split('/')
 
   if (splitPath.length === 3) return '/'
-  else if (splitPath.length > 3) return `/${splitPath[1]}/${splitPath[2]}`
+  else if (splitPath.length > 3) {
+    if (splitPath[2] === 'global') return '/'
+    return `/${splitPath[1]}/${splitPath[2]}`
+  }
   // default path, in case pathname does not match expected format
   else return '/'
 }

@@ -45,8 +45,8 @@ const Post: FC<PostProps> = ({
               <>
                 <a
                   className='font-bold text-zinc-900 text-sm hover:text-indigo-600 transition-colors'
-                  href={`/r/${subredditName}`}>
-                  r/{subredditName}
+                  href={subredditName === 'global' ? '/' : `/r/${subredditName}`}>
+                  {subredditName === 'global' ? '🌍 Global' : `r/${subredditName}`}
                 </a>
                 <span className='px-1'>•</span>
               </>
